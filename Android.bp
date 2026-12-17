@@ -1,0 +1,31 @@
+// LOSP app stores for Vanilla builds: the official F-Droid and Aurora Store APKs from f-droid.org,
+// shipped unmodified (signed by F-Droid) so both keep updating themselves.
+// Picked in the LOSP setup wizard (config.mk). Update the APKs with ./update-apks.sh.
+
+android_app_import {
+    name: "FDroid",
+    apk: "FDroid/FDroid.apk",
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
+
+android_app_import {
+    name: "AuroraStore",
+    apk: "AuroraStore/AuroraStore.apk",
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+}
