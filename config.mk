@@ -8,3 +8,6 @@ endif
 ifeq ($(LOSP_APP_STORE),fdroid_aurora)
 PRODUCT_PACKAGES += AuroraStore
 endif
+
+# GrapheneOS Apps (external/AppStore): installs and updates sandboxed Google Play.
+PRODUCT_PACKAGES += AppStore
